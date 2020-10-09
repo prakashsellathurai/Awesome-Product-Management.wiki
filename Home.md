@@ -1,5 +1,5 @@
 Welcome to the awesome-product-management wiki!
-![banner](/banner.png)
+![banner](https://github.com/prakashsellathurai/awesome-product-management//banner.png)
 
 Curated list of Product Management Resources :seedling: 🚀 🚀
 
